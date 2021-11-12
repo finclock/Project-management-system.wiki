@@ -1,1 +1,1 @@
-![Finclock Project Management system](https://finclock.com/wp-content/uploads/2018/11/Task-Manager-home.png)
+https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/cb63e159-35e1-4fde-b59a-72ff7b287421.png?auto=format
