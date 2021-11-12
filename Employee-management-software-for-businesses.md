@@ -1,0 +1,18 @@
+If you’re a small business owner, one of the most important things to have is an employee management software. This saves you from having to hand out time cards, being able to pay your staff on time and gives you a better manage all of your employees. I’m going to give you a list of the best branded employee management software for business. If your business is growing incredibly fast, you’ll need to implement an employee management software. We have created a list of the best brand employee management software for small businesses. Do you know your employee’s income? Is it equal to their expenses? If not, then you need an employee management software. These are perfect for small businesses that see savings at the end of the month through time tracking and invoicing.
+Luckily we all don’t have to go through that pain. Our program will solve all of your problems and give you peace of mind. You get a program, get rid of time cards, get paid on time and know exactly how much each employee is worth. You can use this software to create employee schedules, manage time off, send out paychecks, track mileage and even more! We’ll help you manage your employees even better. A manager should never have to deal with payroll, but with good [employee management software](https://finclock.com/staff-management-software/) , you can make your life easier When you first step inside of this software, it seems overwhelming and confusing, but we’ll help you get on your way and on track with running your business more effectively. The software can help you to maximize productivity and improve team's performance. We can help you maximize the value of your business by ensuring the staff is happy and satisfied. Do this by providing a great working environment and making staff feel valued. 
+Things are moving more quickly than ever before, and keeping track of everything can be a problem. A good business administration software will help you to chart the course of your business, show your customers where they can buy your product or service, and give you better accountability over your team. This is why I recommend the Finclock Employee Management Software for managing your team. Now that you’ve started your company, don’t waste all of your hard work by making important decisions without using the best employee management software out there. Let’s say you decided to go with a paperless system, but now you realize you need an office suite to help with managing employees. Enter [staff management software](https://finclock.com/staff-management-software/) for business. With it, you can create employee files and communicate with your team more effectively, and it comes with some useful tools such as sales and customer relationship management (CRM) tools.
+More tools for you here...
+This web based [staff management system](https://finclock.com/staff-management-software/) which helps you to manage your employee's attendance, performance details, employee's time sheet, pay slips, salary slips.
+
+The main idea of [online staff management software](https://finclock.com/staff-management-software/) is to automate the daily employee work.
+Finclock is a time tracking software. It lets your employees clock in and clock out of work.
+Employees can clock in and out using PC, mobile or web+Android app. All employees' working hours are instantly recorded and available to view anytime.
+At the same time,
+Finclock also sends notification to employee's email when the employee clocks in or out,
+Finclock also sends notification to manager's email when an employee exceeds his/her working hours,
+Finclock also sends notification to manager's email when an employee is absent.
+
+15
+
+
+
